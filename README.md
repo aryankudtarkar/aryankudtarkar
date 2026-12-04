@@ -1,45 +1,45 @@
 <h1 align="center">Aryan Kudtarkar</h1>
 
-<p align="center"><b>18, shipping AI-native software.</b></p>
+<p align="center"><b>I build, and distribute AI native software.</b></p>
 
-```
-  ┌──────────────────────────────────────────────┐
-  │                                              │
-  │   build  ->  ship  ->  listen  ->  repeat    │
-  │                                              │
-  └──────────────────────────────────────────────┘
-```
+<p align="center">Founded Valesta. Ex-Prettiflow. Working with VC-backed startups since I was 17.</p>
 
-I build software where AI does the work, not just the demo. I'd rather put something rough in front of real people this week than polish it in private for a month.
+<p align="center">
+  <a href="https://linkedin.com/in/aryankudtarkar">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://cal.com/aryankudtarkar/15min">
+    <img src="https://img.shields.io/badge/Book_15_min-111111?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a 15 minute call" />
+  </a>
+</p>
 
-## Currently
+## Now
 
-Building a unified, AI-native system for overdue debt collection operations. Collections is a messy, manual, high-stakes workflow, which makes it a good place to prove that software can do real work.
+Building one AI-native system to run overdue debt collection operations end to end.
 
-## Selected work
+## Before
 
-**[DefySwarm](https://github.com/aryankudtarkar/defyswarm)**
-A defense layer against AI agent swarms. Agents are getting cheap and numerous, so the systems they target need to defend themselves.
+**Valesta, founder and CEO**<br>
+Compliance infrastructure for EU banks. Banks drown in paperwork for their AI systems. Valesta automated the boring parts and kept a person on every decision that matters. I had 20+ customer conversations, pitched C-suite executives at multi-billion-dollar companies, and signed a partnership with a compliance firm serving 46+ countries.
+
+**Prettiflow, a $9.5M AI venture in San Francisco**<br>
+Ran a network of 42 creators: onboarding, contracts, disputes, and the numbers behind the team's decisions. Ran operations for a hackathon. Spent three weeks reading vibecoding communities on Reddit before posting, then wrote posts that fit. 325K+ views, $0 in ads.
+
+**[DefySwarm](https://github.com/aryankudtarkar/defyswarm)**<br>
+A defense layer against AI agent swarms.
+
+**MyBharat 2026**<br>
+National finalist. 600 made it out of 1.3M+.
 
 ## Stack
 
 ```
-  LANGUAGES     Python  ·  JavaScript  ·  HTML  ·  CSS
-
-  AI TOOLING    Claude Code  ·  Codex  ·  Hermes Agent
-                Groq Inference
-
-  INFRA         Modal  ·  Cloudflare  ·  Vercel
-
-  WORKFLOW      Git  ·  GitHub
+LANGUAGES    Python  ·  JavaScript  ·  HTML  ·  CSS
+AGENTS       Claude Code  ·  Codex  ·  Hermes Agent
+INFERENCE    Groq  ·  Modal
+SHIP         Cloudflare  ·  Vercel  ·  Git  ·  GitHub
 ```
 
-## Let's talk
+## Contact
 
-If you're building something in this space, or you want to argue about how agents should work, I'm easy to find.
-
-<p align="center">
-  <a href="https://linkedin.com/in/aryankudtarkar">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-</p>
+Hiring someone who ships, or building in AI and want a second pair of hands? [Book 15 minutes](https://cal.com/aryankudtarkar/15min).
