@@ -19,14 +19,14 @@ Building one AI-native system to run overdue debt collection operations end to e
 
 ## Before
 
+**[DefySwarm](https://github.com/aryankudtarkar/defyswarm)**<br>
+A defense layer against AI agent swarms.
+
 **Valesta, founder and CEO**<br>
 Compliance infrastructure for EU banks. Banks drown in paperwork for their AI systems. Valesta automated the boring parts and kept a person on every decision that matters. I had 20+ customer conversations, pitched C-suite executives at multi-billion-dollar companies, and signed a partnership with a compliance firm serving 46+ countries.
 
 **Prettiflow, a $9.5M AI venture in San Francisco**<br>
 Ran a network of 42 creators: onboarding, contracts, disputes, and the numbers behind the team's decisions. Ran operations for a hackathon. Spent three weeks reading vibecoding communities on Reddit before posting, then wrote posts that fit. 325K+ views, $0 in ads.
-
-**[DefySwarm](https://github.com/aryankudtarkar/defyswarm)**<br>
-A defense layer against AI agent swarms.
 
 **MyBharat 2026**<br>
 National finalist. 600 made it out of 1.3M+.
